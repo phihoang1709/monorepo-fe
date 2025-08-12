@@ -1,0 +1,21 @@
+{
+  "welcome": "Welcome to Admin Dashboard",
+  "dashboard": "Dashboard",
+  "login": "Login",
+  "logout": "Logout",
+  "email": "Email",
+  "password": "Password",
+  "submit": "Submit",
+  "cancel": "Cancel",
+  "save": "Save",
+  "edit": "Edit",
+  "delete": "Delete",
+  "add": "Add",
+  "search": "Search",
+  "loading": "Loading...",
+  "error": "Error",
+  "success": "Success",
+  "users": "Users",
+  "settings": "Settings",
+  "profile": "Profile"
+}

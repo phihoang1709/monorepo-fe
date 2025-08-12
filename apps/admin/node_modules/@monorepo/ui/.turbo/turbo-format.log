@@ -1,0 +1,5 @@
+
+> @monorepo/ui@0.1.0 format C:\codeenv\reactjs\monorepo-fe\packages\ui
+> biome format --write src/
+
+Formatted 8 files in 3ms. Fixed 1 file.

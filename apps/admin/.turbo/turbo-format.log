@@ -1,0 +1,5 @@
+
+> admin@0.0.0 format C:\codeenv\reactjs\monorepo-fe\apps\admin
+> biome format --write src/
+
+Formatted 17 files in 4ms. Fixed 1 file.

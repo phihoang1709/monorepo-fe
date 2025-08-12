@@ -1,0 +1,21 @@
+{
+  "welcome": "Chào mừng đến với Bảng điều khiển Admin",
+  "dashboard": "Bảng điều khiển",
+  "login": "Đăng nhập",
+  "logout": "Đăng xuất",
+  "email": "Email",
+  "password": "Mật khẩu",
+  "submit": "Gửi",
+  "cancel": "Hủy",
+  "save": "Lưu",
+  "edit": "Chỉnh sửa",
+  "delete": "Xóa",
+  "add": "Thêm",
+  "search": "Tìm kiếm",
+  "loading": "Đang tải...",
+  "error": "Lỗi",
+  "success": "Thành công",
+  "users": "Người dùng",
+  "settings": "Cài đặt",
+  "profile": "Hồ sơ"
+}

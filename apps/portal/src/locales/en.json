@@ -1,0 +1,19 @@
+{
+  "welcome": "Welcome to Portal",
+  "home": "Home",
+  "about": "About",
+  "contact": "Contact",
+  "services": "Services",
+  "products": "Products",
+  "news": "News",
+  "blog": "Blog",
+  "search": "Search",
+  "loading": "Loading...",
+  "error": "Error",
+  "success": "Success",
+  "learn_more": "Learn More",
+  "get_started": "Get Started",
+  "read_more": "Read More",
+  "back_to_top": "Back to Top",
+  "footer_text": "© 2024 Portal. All rights reserved."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "monorepo-fe",
+  "private": true,
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "dev:admin": "turbo dev --filter=admin",
+    "dev:portal": "turbo dev --filter=portal",
+    "build:admin": "turbo build --filter=admin",
+    "build:portal": "turbo build --filter=portal",
+    "lint": "turbo lint",
+    "format": "turbo format",
+    "type-check": "turbo type-check",
+    "clean": "turbo clean",
+    "prepare": "husky install",
+    "docker:build:admin": "docker build -f apps/admin/Dockerfile -t admin-app .",
+    "docker:build:portal": "docker build -f apps/portal/Dockerfile -t portal-app ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "husky": "^9.1.6",
+    "lint-staged": "^15.2.10",
+    "tailwindcss": "^4.0.0",
+    "turbo": "^2.5.5",
+    "typescript": "^5.7.2"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx,json,css,md}": [
+      "biome format --write",
+      "biome lint --write"
+    ]
+  }
+}

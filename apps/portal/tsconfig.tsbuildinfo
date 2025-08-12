@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/i18n.ts","./src/main.tsx","./src/components/errorboundary.tsx","./src/components/layout.tsx","./src/hooks/usetheme.ts","./src/pages/about.tsx","./src/pages/home.tsx","./src/store/api.ts","./src/store/index.ts","./src/store/slices/uislice.ts","./src/types/index.ts","./src/utils/cn.ts"],"version":"5.9.2"}

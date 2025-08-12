@@ -1,0 +1,5 @@
+
+> @monorepo/ui@0.1.0 lint C:\codeenv\reactjs\monorepo-fe\packages\ui
+> biome lint src/
+
+Checked 8 files in 3ms. No fixes applied.
